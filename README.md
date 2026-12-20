@@ -91,6 +91,14 @@ All PingBell activity is logged to:
 var/log/pingbell.log
 ```
 
+## About
+
+Built and maintained by [Byte8](https://byte8.io), makers of monitoring,
+deployment and integration tools for Magento, Adobe Commerce and Mage-OS.
+
+- Product page: [byte8.io/integrations/pingbell](https://byte8.io/integrations/pingbell)
+- Documentation: [docs.byte8.io/pingbell](https://docs.byte8.io/pingbell/)
+
 ## License
 
 MIT — see [LICENSE.txt](LICENSE.txt) for details.

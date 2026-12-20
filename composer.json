@@ -16,12 +16,13 @@
     "homepage": "https://byte8.io/integrations/pingbell",
     "support": {
         "email": "helo@byte8.io",
-        "docs": "https://byte8.io/integrations/pingbell"
+        "docs": "https://docs.byte8.io/pingbell/"
     },
     "authors": [
         {
             "name": "Byte8 Ltd",
-            "email": "helo@byte8.io"
+            "email": "helo@byte8.io",
+            "homepage": "https://byte8.io"
         }
     ],
     "require": {
