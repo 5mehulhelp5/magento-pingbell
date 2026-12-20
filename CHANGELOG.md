@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.3](https://github.com/byte8io/magento-pingbell/compare/v1.4.2...v1.4.3) (2026-12-20)
+
+
+### Documentation
+
+* link the docs site and add About section ([dfd78ef](https://github.com/byte8io/magento-pingbell/commit/dfd78efe8e196a0c5cbd30c6c9d0cb354ea5571b))
+
 ## [1.4.2](https://github.com/byte8io/magento-pingbell/compare/v1.4.1...v1.4.2) (2026-09-26)
 
 
